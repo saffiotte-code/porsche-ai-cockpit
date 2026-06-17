@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Porsche AI Cockpit</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <div>
+          <p class="eyebrow">Porsche AI Cockpit</p>
+          <h1>Telemetry dashboard with intelligent agent insights</h1>
+          <p>Live Porsche performance data, risk scoring, and agent analysis for telemetry, tire health, and lap optimization.</p>
+        </div>
+      </header>
+
+      <main class="grid-layout">
+        <section class="card telemetry-card">
+          <div class="card-header">
+            <h2>Live telemetry</h2>
+            <span id="riskBadge" class="badge low">LOW RISK</span>
+          </div>
+          <div class="stats-grid">
+            <div class="stat-box"><span>Speed</span><strong id="speedValue">0 km/h</strong></div>
+            <div class="stat-box"><span>RPM</span><strong id="rpmValue">0 rpm</strong></div>
+            <div class="stat-box"><span>Oil Temp</span><strong id="oilValue">0 °C</strong></div>
+            <div class="stat-box"><span>Battery</span><strong id="batteryValue">0 %</strong></div>
+            <div class="stat-box"><span>Fuel</span><strong id="fuelValue">0 %</strong></div>
+            <div class="stat-box"><span>Lap Pace</span><strong id="lapValue">0 s</strong></div>
+          </div>
+
+          <div class="chart-card">
+            <h3>Recent trend</h3>
+            <canvas id="trendChart" height="160"></canvas>
+          </div>
+
+          <div class="tire-grid">
+            <div class="tire-card"><strong>FL</strong><span id="tireFL">0 psi</span></div>
+            <div class="tire-card"><strong>FR</strong><span id="tireFR">0 psi</span></div>
+            <div class="tire-card"><strong>RL</strong><span id="tireRL">0 psi</span></div>
+            <div class="tire-card"><strong>RR</strong><span id="tireRR">0 psi</span></div>
+          </div>
+        </section>
+
+        <section class="card agent-card">
+          <div class="card-header">
+            <h2>Intelligent agent</h2>
+          </div>
+          <div class="agent-panel" id="conversation"></div>
+          <form id="agentForm" class="agent-form">
+            <input id="agentInput" type="text" placeholder="Ask about the Porsche telemetry..." autocomplete="off" />
+            <button type="submit">Send</button>
+          </form>
+        </section>
+      </main>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>

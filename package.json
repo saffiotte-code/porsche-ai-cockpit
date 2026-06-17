@@ -1,0 +1,22 @@
+{
+  "name": "porsche-ai-cockpit",
+  "version": "0.1.0",
+  "description": "AI-powered Porsche telemetry dashboard with intelligent agents",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "porsche",
+    "telemetry",
+    "dashboard",
+    "ai",
+    "agents"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.4"
+  }
+}

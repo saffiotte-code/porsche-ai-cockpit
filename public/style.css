@@ -1,0 +1,231 @@
+:root {
+  color-scheme: dark;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: #07070f;
+  color: #f6f7fb;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+.page-shell {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 28px 24px 40px;
+}
+
+.hero {
+  display: grid;
+  gap: 18px;
+  padding: 28px 32px;
+  border-radius: 28px;
+  background: linear-gradient(135deg, #11121d 0%, #1b1632 100%);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.eyebrow {
+  margin: 0 0 6px;
+  font-size: 0.9rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #8a92a6;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2rem, 4vw, 3.4rem);
+  line-height: 1.05;
+}
+
+p {
+  margin: 0;
+  color: #b5b9d2;
+}
+
+.grid-layout {
+  display: grid;
+  gap: 24px;
+  margin-top: 24px;
+  grid-template-columns: 1.3fr 0.7fr;
+}
+
+.card {
+  border-radius: 24px;
+  padding: 24px;
+  background: rgba(18, 18, 33, 0.9);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  box-shadow: 0 24px 70px rgba(8, 15, 36, 0.14);
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.badge {
+  display: inline-flex;
+  padding: 10px 14px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 0.85rem;
+  letter-spacing: 0.02em;
+}
+
+.badge.low { background: rgba(45, 181, 142, 0.16); color: #35d7a0; }
+.badge.medium { background: rgba(250, 171, 45, 0.16); color: #f9b531; }
+.badge.high { background: rgba(250, 74, 64, 0.16); color: #ff6f61; }
+
+.stats-grid {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.stat-box {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 18px 20px;
+  border-radius: 18px;
+}
+
+.stat-box span {
+  display: block;
+  color: #9da3c7;
+  margin-bottom: 8px;
+}
+
+.stat-box strong {
+  font-size: 1.5rem;
+}
+
+.chart-card {
+  margin-top: 24px;
+  padding: 20px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.chart-card h3 {
+  margin: 0 0 14px;
+  color: #d7dcff;
+}
+
+.tire-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 22px;
+}
+
+.tire-card {
+  padding: 16px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.03);
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.tire-card strong {
+  display: block;
+  font-size: 0.95rem;
+  color: #9da3c7;
+  margin-bottom: 8px;
+}
+
+.tire-card span {
+  font-size: 1.3rem;
+}
+
+.agent-card {
+  display: flex;
+  flex-direction: column;
+  min-height: 500px;
+}
+
+.agent-panel {
+  flex: 1;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding-right: 6px;
+}
+
+.message {
+  padding: 18px 20px;
+  border-radius: 22px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.message.user {
+  align-self: flex-end;
+  background: linear-gradient(135deg, rgba(21, 96, 255, 0.2), rgba(103, 55, 255, 0.22));
+}
+
+.message.agent {
+  align-self: flex-start;
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.message p {
+  margin: 0;
+  white-space: pre-wrap;
+}
+
+.agent-form {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.agent-form input {
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 16px;
+  padding: 16px 18px;
+  font-size: 1rem;
+  color: #f6f7fb;
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.agent-form button {
+  border: none;
+  border-radius: 16px;
+  padding: 16px 22px;
+  background: #3f6cff;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.agent-form button:hover {
+  background: #476cff;
+}
+
+@media (max-width: 980px) {
+  .grid-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 660px) {
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+  .tire-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
